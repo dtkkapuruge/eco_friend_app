@@ -42,3 +42,12 @@ android {
 flutter {
     source = "../.."
 }
+android {
+    // your android config...
+}
+
+dependencies {
+    // your dependencies...
+}
+
+apply plugin: 'com.google.gms.google-services' // ✅ Add this

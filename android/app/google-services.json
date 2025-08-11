@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "71601396603",
+    "project_id": "eco-friend-19dbe",
+    "storage_bucket": "eco-friend-19dbe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:71601396603:android:7bda20646a17a33fb6fbde",
+        "android_client_info": {
+          "package_name": "com.yourname.ecofriend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBl8riP9nWqYTZzc8Tw59F3B5zvqJsG1zo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
